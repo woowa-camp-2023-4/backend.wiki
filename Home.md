@@ -1,4 +1,4 @@
-# 든든킷
+# 든든위키
 ## 팀 문화
 
 [팀 원칙](https://github.com/woowa-camp-2023-4/backend/wiki/%ED%8C%80-%EC%9B%90%EC%B9%99)
@@ -21,5 +21,14 @@
 
 ## 성능 이슈 및 해결 과정
 
+[든든킷 재고 관리 개선기](https://github.com/woowa-camp-2023-4/backend/wiki/%EB%93%A0%EB%93%A0%ED%82%B7-%EC%9E%AC%EA%B3%A0-%EA%B4%80%EB%A6%AC-%EA%B0%9C%EC%84%A0%EA%B8%B0)
+
+[주문 내역 조회 속도 이슈](https://github.com/woowa-camp-2023-4/backend/wiki/%EC%A3%BC%EB%AC%B8-%EB%82%B4%EC%97%AD-%EC%A1%B0%ED%9A%8C-%EC%86%8D%EB%8F%84-%EC%9D%B4%EC%8A%88)
+
+[OOM 문제 발생 및 해결 과정](https://github.com/woowa-camp-2023-4/backend/wiki/OOM-%EB%AC%B8%EC%A0%9C-%EB%B0%9C%EC%83%9D-%EB%B0%8F-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)
+
+[상품 리스트 조회 성능 개선기 (캐시)](https://github.com/woowa-camp-2023-4/backend/wiki/%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0-(%EC%BA%90%EC%8B%9C))
+
+[상품 리스트 조회 성능 개선기 (커서)](https://github.com/woowa-camp-2023-4/backend/wiki/%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0-(%EC%BB%A4%EC%84%9C))
 
 
