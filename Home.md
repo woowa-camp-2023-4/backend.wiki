@@ -1,7 +1,23 @@
 # 든든킷
 ## 팀 문화
 
-- [팀 원칙](https://github.com/woowa-camp-2023-4/backend/wiki/%ED%8C%80-%EC%9B%90%EC%B9%99)
+[팀 원칙](https://github.com/woowa-camp-2023-4/backend/wiki/%ED%8C%80-%EC%9B%90%EC%B9%99)
+
+[코드 컨벤션](https://github.com/woowa-camp-2023-4/backend/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
+## 팀 회의록
+
+[로버트는 얼마나 좋았을까 풀 코스 회의 (2023‐08‐15)](https://github.com/woowa-camp-2023-4/backend/wiki/%EB%A1%9C%EB%B2%84%ED%8A%B8%EB%8A%94-%EC%96%BC%EB%A7%88%EB%82%98-%EC%A2%8B%EC%95%98%EC%9D%84%EA%B9%8C-%ED%92%80-%EC%BD%94%EC%8A%A4-%ED%9A%8C%EC%9D%98-(2023%E2%80%9008%E2%80%9015))
+
+[출근하느라 얼마나 힘들었을까 회의 (2023‐08‐16)](https://github.com/woowa-camp-2023-4/backend/wiki/%EC%B6%9C%EA%B7%BC%ED%95%98%EB%8A%90%EB%9D%BC-%EC%96%BC%EB%A7%88%EB%82%98-%ED%9E%98%EB%93%A4%EC%97%88%EC%9D%84%EA%B9%8C-%ED%9A%8C%EC%9D%98-(2023%E2%80%9008%E2%80%9016))
+
+[이럴거면 왜 퇴근했을까 회의 (2023‐08‐17)](https://github.com/woowa-camp-2023-4/backend/wiki/%EC%9D%B4%EB%9F%B4%EA%B1%B0%EB%A9%B4-%EC%99%9C-%ED%87%B4%EA%B7%BC%ED%96%88%EC%9D%84%EA%B9%8C-%ED%9A%8C%EC%9D%98-(2023%E2%80%9008%E2%80%9017))
+
+[데모는 얼마나 재밌을까 회의 (2023‐08‐23)](https://github.com/woowa-camp-2023-4/backend/wiki/%EB%8D%B0%EB%AA%A8%EB%8A%94-%EC%96%BC%EB%A7%88%EB%82%98-%EC%9E%AC%EB%B0%8C%EC%9D%84%EA%B9%8C-%ED%9A%8C%EC%9D%98-(2023%E2%80%9008%E2%80%9023))
+
+[오늘 컨디션은 얼마나 좋을까 회의 (2023‐08‐24)](https://github.com/woowa-camp-2023-4/backend/wiki/%EC%98%A4%EB%8A%98-%EC%BB%A8%EB%94%94%EC%85%98%EC%9D%80-%EC%96%BC%EB%A7%88%EB%82%98-%EC%A2%8B%EC%9D%84%EA%B9%8C-%ED%9A%8C%EC%9D%98-(2023%E2%80%9008%E2%80%9024))
+
+[오늘은 집가서 롤 해야지(할 수 있겠냐?) 회의 (2023‐08‐25)](https://github.com/woowa-camp-2023-4/backend/wiki/%EC%98%A4%EB%8A%98%EC%9D%80-%EC%A7%91%EA%B0%80%EC%84%9C-%EB%A1%A4-%ED%95%B4%EC%95%BC%EC%A7%80(%ED%95%A0-%EC%88%98-%EC%9E%88%EA%B2%A0%EB%83%90%3F)-%ED%9A%8C%EC%9D%98-(2023%E2%80%9008%E2%80%9025))
 
 ## 성능 이슈 및 해결 과정
 
