@@ -5,6 +5,8 @@
 
 [코드 컨벤션](https://github.com/woowa-camp-2023-4/backend/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
+[설계 규칙](https://github.com/woowa-camp-2023-4/backend/wiki/%EC%84%A4%EA%B3%84-%EA%B7%9C%EC%B9%99)
+
 ## 팀 회의록
 
 [로버트는 얼마나 좋았을까 풀 코스 회의 (2023‐08‐15)](https://github.com/woowa-camp-2023-4/backend/wiki/%EB%A1%9C%EB%B2%84%ED%8A%B8%EB%8A%94-%EC%96%BC%EB%A7%88%EB%82%98-%EC%A2%8B%EC%95%98%EC%9D%84%EA%B9%8C-%ED%92%80-%EC%BD%94%EC%8A%A4-%ED%9A%8C%EC%9D%98-(2023%E2%80%9008%E2%80%9015))
